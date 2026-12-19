@@ -1,2 +1,2 @@
 # best
-it is just trial DIOS
+it is just trial DIOS dude!
